@@ -126,7 +126,6 @@ class Lemming:
             self.deplacement(ligneDestination, self.col+ self.dir)
             self.li = ligneDestination
             self.col = self.col + self.dir
-            self.demitour = 0
         else:
             self.dir= -self.dir
             self.demitour += 1
