@@ -196,29 +196,6 @@ class Jeu:
         
 jeu=Jeu("grotte_1.txt")
 jeu.demarre()                
-        
-        
-    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
