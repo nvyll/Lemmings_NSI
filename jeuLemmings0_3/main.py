@@ -84,12 +84,18 @@ class Lemming:
         self.li = ligne
         self.col = colonne
         self.dir = 1
+        self.demitour = 0
+
+    def est_bloque(self):
+        return self.demitour >= 3
         
     def __str__(self):
         """
         Affiche le lemming
         """
-        if self.dir == 1:
+        if self.est_bloque():
+            return "X"
+        elif self.dir == 1:
             return ">"
         else:
             return "<"
@@ -119,9 +125,11 @@ class Lemming:
                 ligneDestination = ligneDestination+1
             self.deplacement(ligneDestination, self.col+ self.dir)
             self.li = ligneDestination
-            self.col = self.col + self.dir           
+            self.col = self.col + self.dir
+            self.demitour = 0
         else:
             self.dir= -self.dir
+            self.demitour += 1
             
     def sort(self):
         """
